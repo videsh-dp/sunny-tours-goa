@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunny Tours And Travel Goa</title>
+<meta name="description" content="Car and bike rental, airport transfers, outstation rides and sightseeing in Goa. Based in Nerul, open 24 hours. Book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, friendly, local — a family-run rental desk in Nerul, plain words, fast to act on.
+   IDEA: the hand-painted signboard outside a Goa rental shop: bold name, sun, what we do, a number to call.
+   PICTURE: a coastal road at golden hour with palms, a hatchback and a scooter heading to the beach.
+   COLOUR and TYPE: sun yellow #ffc93c dominant, sea blue #0b5c7a support, laterite #c4442a accent; Baloo 2 + Nunito Sans.
+   LAYOUT: hero band with title and actions over the scene; services grid; booking steps; visit us; footer. */
+:root{color-scheme:light dark;--bg:light-dark(#fffaf0,#0d1c24);--ink:light-dark(#14262e,#f4efe4);--mute:light-dark(#4f5f66,#a9b8bd);--sun:#ffc93c;--sea:light-dark(#0b5c7a,#5ec4e6);--lat:light-dark(#c4442a,#ff8a6b);--card:light-dark(#ffffff,#13303b);--line:light-dark(#efe3c8,#1f4452)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1140px;margin:0 auto}
+.hero{background:var(--sun);color:#14262e;padding-bottom:0}
+.top{display:flex;align-items:center;gap:12px;font-weight:700}.mark{width:44px;height:44px;border-radius:50%;background:#14262e;display:grid;place-items:center;flex:none}
+.top span{font-size:15px}.top a{margin-left:auto;color:#14262e;font-weight:700;text-decoration:none;white-space:nowrap}
+.heroin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:end;margin-top:28px}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:800}.lead{font-size:19px;max-width:30em;margin:14px 0 22px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 22px;border-radius:14px;font:800 17px "Nunito Sans",sans-serif;text-decoration:none;white-space:nowrap}
+.btn.wa{background:#14262e;color:#ffc93c}.btn.call{background:#fff;color:#14262e;border:2px solid #14262e}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;font-weight:700;margin-bottom:28px}.facts span:before{content:"● ";color:#c4442a}
+.scene{display:block;width:100%;height:auto}
+h2{font-size:clamp(32px,4vw,44px);margin-bottom:8px}.sub{color:var(--mute);margin:0 0 26px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.svc h3{font-size:24px;margin:10px 0 4px}.svc p{margin:0;color:var(--mute);font-size:16px}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--sun);display:grid;place-items:center}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;counter-reset:s}
+.step{border-top:4px solid var(--sea);padding-top:14px}.step b{font-family:"Baloo 2",sans-serif;font-size:24px;display:block}
+.step p{margin:4px 0 0;color:var(--mute)}
+.bring{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.visit{background:var(--sea);color:#fff}.visit .sub{color:light-dark(#d7eef6,#0d1c24)}
+:root[data-theme=dark] .visit,.visit{--ink:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .visit .sub{color:#0d1c24}}
+.vis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.vis dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0;font-size:17px}.vis dt{opacity:.8}.vis dd{margin:0;font-weight:700}
+.vis a{color:inherit}
+.visit .btn.wa{background:var(--sun);color:#14262e}.visit .btn.call{background:transparent;color:#fff;border-color:#fff}
+footer{font-size:14px;color:var(--mute)}
+:focus-visible{outline:3px solid var(--lat);outline-offset:3px}
+@media(max-width:820px){.heroin,.vis{grid-template-columns:minmax(0,1fr)}.grid,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid,.steps{grid-template-columns:minmax(0,1fr)}.top span,.top a{display:none}}
+@media(prefers-reduced-motion:no-preference){.wheel{transform-box:fill-box;transform-origin:center;animation:spin 1.4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
+</style>
+</head>
+<body>
+<section class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <div class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26"><circle cx="13" cy="13" r="6" fill="#ffc93c"/><g stroke="#ffc93c" stroke-width="2.4" stroke-linecap="round"><path d="M13 1.5v3M13 21.5v3M1.5 13h3M21.5 13h3M4.9 4.9l2.1 2.1M19 19l2.1 2.1M4.9 21.1 7 19M19 7l2.1-2.1"/></g></svg></div>
+      <div>Sunny Tours And Travel <span>· Nerul, Goa</span></div>
+      <a href="tel:+919881465539">+91 98814 65539</a>
+    </div>
+    <div class="heroin">
+      <div>
+        <h1>Cars, bikes and rides across Goa</h1>
+        <p class="lead">Self-drive cars and scooters, airport pickups, outstation trips and sightseeing, from our desk in Nerul. Message us your dates and we'll keep a vehicle ready.</p>
+        <div class="acts">
+          <a class="btn wa" href="https://wa.me/919881465539?text=Hi%20Sunny%20Tours%2C%20I%20need%20a%20car%2Fbike%20from%20__%20to%20__." target="_blank" rel="noopener">Book on WhatsApp</a>
+          <a class="btn call" href="tel:+919881465539">Call now</a>
+        </div>
+        <div class="facts"><span>Open 24 hours, all week</span><span>Rated 5.0 on Google</span><span>Pickup across North Goa</span></div>
+      </div>
+      <svg class="scene" viewBox="0 60 640 300" role="img" aria-label="A hatchback and a scooter on a coastal road with palm trees at sunset">
+        <circle cx="470" cy="150" r="78" fill="#ffe08a"/><circle cx="470" cy="150" r="52" fill="#fff3c4"/>
+        <path d="M0 210 Q160 186 320 204 T640 196 V360 H0Z" fill="#0b5c7a"/>
+        <path d="M0 228 Q160 212 320 226 T640 220" stroke="#5ec4e6" stroke-width="3" fill="none" opacity=".6"/>
+        <path d="M0 258 Q200 236 360 250 T640 244 V360 H0Z" fill="#f2d39a"/>
+        <path d="M0 292 Q220 274 400 286 T640 282 V360 H0Z" fill="#3a3f45"/>
+        <path d="M0 322 Q220 306 400 318 T640 314" stroke="#ffc93c" stroke-width="4" stroke-dasharray="26 22" fill="none"/>
+        <g fill="#2f6b3a"><path d="M86 268 q6-70 22-118" stroke="#6b4a2b" stroke-width="7" fill="none"/><path d="M108 150 q-40-6-66 18 q34-10 62-12z M108 150 q-10-36-44-46 q28 20 40 46z M108 150 q22-34 60-34 q-36 10-56 34z M108 150 q40 4 58 34 q-26-24-56-30z"/></g>
+        <g fill="#2f6b3a"><path d="M572 272 q-4-62-20-104" stroke="#6b4a2b" stroke-width="6" fill="none"/><path d="M552 168 q36-8 60 12 q-30-6-56-8z M552 168 q8-32 38-42 q-24 18-34 42z M552 168 q-20-30-54-30 q32 8 50 30z M552 168 q-36 4-52 30 q24-22 50-26z"/></g>
+        <g transform="translate(214 248)">
+          <path d="M8 46 q2-22 22-26 l26-22 q8-6 20-6 h58 q14 0 24 10 l22 20 q24 2 30 18 v14 q0 6-6 6 H14 q-6 0-6-6z" fill="#c4442a"/>
+          <path d="M66 14 q4-4 12-4 h22 v20 H50z" fill="#cfe9f4"/><path d="M106 10 h22 q10 0 16 8 l12 12 H106z" fill="#cfe9f4"/>
+          <rect x="176" y="40" width="12" height="6" rx="2" fill="#ffe08a"/>
+          <g class="wheel"><circle cx="54" cy="62" r="15" fill="#14262e"/><circle cx="54" cy="62" r="6" fill="#d9d9d9"/><path d="M54 50v24M42 62h24" stroke="#888" stroke-width="2"/></g>
+          <g class="wheel"><circle cx="156" cy="62" r="15" fill="#14262e"/><circle cx="156" cy="62" r="6" fill="#d9d9d9"/><path d="M156 50v24M144 62h24" stroke="#888" stroke-width="2"/></g>
+        </g>
+        <g transform="translate(446 270)">
+          <path d="M14 34 q4-18 22-20 h30 l10-16 h10 l-8 18 q14 4 18 18z" fill="#0b5c7a"/>
+          <path d="M40 14 q8-10 22-8" stroke="#14262e" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <g class="wheel"><circle cx="24" cy="42" r="11" fill="#14262e"/><circle cx="24" cy="42" r="4" fill="#d9d9d9"/></g>
+          <g class="wheel"><circle cx="92" cy="42" r="11" fill="#14262e"/><circle cx="92" cy="42" r="4" fill="#d9d9d9"/></g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="sub">One number for getting around Goa, whether you want to drive yourself or be driven.</p>
+    <div class="grid">
+      <div class="svc"><div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14262e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16v-4l2-5h14l2 5v4z"/><circle cx="7.5" cy="16.5" r="1.8"/><circle cx="16.5" cy="16.5" r="1.8"/></svg></div><h3>Self-drive cars</h3><p>Hatchbacks, sedans and SUVs for a day, a weekend or your whole trip.</p></div>
+      <div class="svc"><div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14262e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="2.5"/><circle cx="18" cy="17" r="2.5"/><path d="M8.5 17h5l3-7h-4M15 5h3l1 3"/></svg></div><h3>Bikes and scooters</h3><p>Easy scooters for beach hopping and bikes for longer rides.</p></div>
+      <div class="svc"><div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14262e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15l9-2 4-9 2 1-2 8 6 2-1 2-7-1-4 4H7l2-4-6 0z"/></svg></div><h3>Airport transfers</h3><p>Pickup and drop for Mopa and Dabolim airports and railway stations.</p></div>
+      <div class="svc"><div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14262e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg></div><h3>Local sightseeing</h3><p>North and South Goa day trips with a driver who knows the roads.</p></div>
+      <div class="svc"><div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14262e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21L10 3M17 21L14 3M12 6v2M12 11v2M12 16v2"/></svg></div><h3>Outstation rides</h3><p>Comfortable cabs for trips beyond Goa.</p></div>
+      <div class="svc"><div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14262e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16V7h13l5 4v5z"/><path d="M15 7v4h5"/><circle cx="6.5" cy="16.5" r="1.8"/><circle cx="16.5" cy="16.5" r="1.8"/></svg></div><h3>Groups</h3><p>AC tempo travellers for families, weddings and office groups.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Booking is simple</h2>
+    <p class="sub">Most bookings are sorted in a few messages.</p>
+    <div class="steps">
+      <div class="step"><b>1. Message us</b><p>Send your dates, pickup point and the vehicle you'd like on WhatsApp.</p></div>
+      <div class="step"><b>2. Get your rate</b><p>We reply with availability, price and the deposit.</p></div>
+      <div class="step"><b>3. Pick up and go</b><p>Collect from Nerul or we bring it to your stay, airport or station.</p></div>
+    </div>
+    <div class="bring"><b>Please bring:</b> your original driving licence (for self-drive) and one photo ID. A refundable deposit applies to self-drive rentals.</div>
+  </div>
+</section>
+
+<section class="band visit">
+  <div class="wrap vis">
+    <div>
+      <h2>Visit or call us</h2>
+      <p class="sub">We're open round the clock, every day.</p>
+      <div class="acts">
+        <a class="btn wa" href="https://wa.me/919881465539?text=Hi%20Sunny%20Tours%2C%20I%20need%20a%20car%2Fbike%20from%20__%20to%20__." target="_blank" rel="noopener">WhatsApp us</a>
+        <a class="btn call" href="tel:+919881465539">Call +91 98814 65539</a>
+      </div>
+    </div>
+    <dl>
+      <dt>Address</dt><dd>Fattawado, Nerul, Goa 403114</dd>
+      <dt>Phone</dt><dd>+91 98814 65539</dd>
+      <dt>Hours</dt><dd>Open 24 hours, Monday to Sunday</dd>
+      <dt>Map</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Sunny+Tours+And+Travel+Goa+Nerul" target="_blank" rel="noopener">Open in Google Maps</a></dd>
+      <dt>Reviews</dt><dd><a href="https://www.google.com/search?q=Sunny+Tours+And+Travel+Goa" target="_blank" rel="noopener">See our reviews on Google</a></dd>
+    </dl>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">© <span id="yr">2026</span> Sunny Tours And Travel Goa · Nerul, Goa</div>
+</footer>
+<script>{const y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear()}</script>
+</body>
+</html>
